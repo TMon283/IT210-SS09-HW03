@@ -1,0 +1,5 @@
+- Công cụ cần dùng: Cookie
+- Ta không sử dụng session vì session sẽ chết ngay khi ta đóng trình duyệt -> không thể đảm bảo cấu hình
+qua nhiều lần mở trình duyệt
+- Chặn bẫy dữ liệu XSS: Hacker có thể đọc document.cookie bằng JavaScript nếu cookie không được bảo vệ
+-> Sử dụng HttpOnly cho cookie để cookie chỉ được gửi qua Http Request, không thể truy cập bằng js
